@@ -4,43 +4,73 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CAMEL 骆驼女鞋「开心柠萌」· 场景需求卡</title>
+<style>）
+  使用说明（跨平台通用，详见 references/report-style-guide.md）：
+  1. 复制本文件后只替换 {占位} 与注释指定内容，禁止改 CSS / class / 配色；
+  2. 每张场景卡复制整张 .scard；主攻=p-main（橙）、可测试=p-test（蓝）、待确认=p-pend（灰）；
+  3. ✓ 已验证行必填真实内容侧证据；无证据的场景标"蓝海待测"并降级，不得伪造；
+  4. 口播钩子写在 .shoot 内，禁止自行加色或换字体。
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>场景需求卡 · {商品名}</title>
 <style>
   *{box-sizing:border-box;margin:0;padding:0;}
-  body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#faf8f5;color:#2b2b2b;line-height:1.7;padding:32px 16px 48px;}
+  :root{
+    --bg:#faf8f5;--ink:#2b2b2b;--ink2:#4a453f;--muted:#8a8178;--line:#ece7e0;--line2:#e5dfd6;
+    --brown:#3d332b;--brown2:#6b5b4d;--brown3:#8a7a68;
+    --accent:#c25e3c;--accent-soft:#fde8e8;--accent-ink:#b03535;
+    --blue:#2f6bd6;--blue-soft:#e8f0fe;--blue-ink:#1f4a8a;
+    --green:#1f7a4d;--green-soft:#e3f2e8;--amber:#9a6a00;--amber-soft:#fdf0dc;
+    --gray:#9a9a9a;--gray-soft:#ececec;
+    --info:#f4f0ea;--bluebox:#eef4ff;--bluebox-line:#d4e0f5;
+    --radius:14px;--shadow:0 2px 8px rgba(90,70,50,.05);
+  }
+  body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;padding:32px 16px 48px;}
   .wrap{max-width:1080px;margin:0 auto;}
-  .hero{background:linear-gradient(135deg,#4a3f35 0%,#6b5b4d 55%,#8a7a68 100%);color:#fff;border-radius:16px;padding:26px 30px;position:relative;overflow:hidden;}
-  .hero::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.06);}
+  .hero{background:linear-gradient(135deg,var(--brown) 0%,var(--brown2) 55%,var(--brown3) 100%);color:#fff;border-radius:16px;padding:26px 30px;position:relative;overflow:hidden;}
+  .hero::after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,.06);}
   .hero .brand{font-size:13px;letter-spacing:2px;opacity:.85;font-weight:600;}
-  .hero h1{font-size:25px;margin:6px 0 2px;font-weight:700;}
-  .hero .model{font-size:15px;opacity:.9;}
+  .hero h1{font-size:26px;margin:6px 0 2px;font-weight:700;}
+  .hero .sub{font-size:15px;opacity:.92;}
   .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
   .chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 12px;font-size:12.5px;}
-  .chip b{font-weight:700;}
+  .input{margin-top:18px;background:var(--info);border-radius:12px;padding:12px 16px;font-size:12.5px;color:#5a5148;line-height:1.7;}
+  .input b{color:var(--brown);}
+  .sec-title{font-size:18px;font-weight:700;margin:28px 0 12px;color:var(--brown);}
+  .scard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-bottom:12px;box-shadow:var(--shadow);}
+  .shead{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;}
+  .sname{font-size:16px;font-weight:800;color:var(--brown);}
+  .prio{font-size:12.5px;font-weight:800;border-radius:8px;padding:3px 10px;color:#fff;}
+  .p-main{background:var(--accent);} .p-test{background:var(--blue);} .p-pend{background:var(--gray);}
+  .rowline{font-size:13px;color:var(--ink2);margin:6px 0;line-height:1.6;}
+  .rowline b{color:var(--brown);}
+  .rowline .lb{display:inline-block;min-width:3.6em;color:var(--muted);font-weight:700;font-size:12.5px;}
+  .shoot{font-size:13px;background:#f7f3ec;border-radius:10px;padding:8px 12px;color:#5a5148;margin:8px 0;line-height:1.7;}
+  .shoot .hk{color:var(--accent);font-weight:700;}
+  .verified{font-size:12px;color:var(--muted);background:#f4f7fb;border-radius:6px;padding:4px 10px;display:inline-block;margin-top:3px;}
+  .verified b{color:var(--green);}
+  .pending{color:var(--amber);}
+  /* 样例兼容组件（预制 class，禁止自行扩展新 class） */
   .imgs{display:flex;gap:12px;margin-top:16px;}
   .imgs img{flex:1;min-width:0;border-radius:10px;max-height:200px;object-fit:cover;display:block;}
-  .how{margin-top:18px;background:#f4f0ea;border-radius:10px;padding:10px 14px;font-size:12.5px;color:#5a5148;}
-  .how b{color:#3d332b;}
-  .sec-title{font-size:17px;font-weight:700;margin:24px 0 10px;color:#3d332b;}
-  .card{background:#fff;border:1px solid #ece7e0;border-radius:12px;padding:16px 18px;box-shadow:0 2px 8px rgba(90,70,50,.05);margin-bottom:12px;}
+  .how{margin-top:18px;background:var(--info);border-radius:12px;padding:12px 16px;font-size:12.5px;color:#5a5148;}
+  .how b{color:var(--brown);}
+  .model{font-size:15px;opacity:.9;}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow);margin-bottom:12px;}
   .card-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;}
-  .sname{font-size:16px;font-weight:800;color:#3d332b;}
-  .prio{font-size:12px;font-weight:800;border-radius:8px;padding:3px 10px;color:#fff;}
-  .p-main{background:#c25e3c;} .p-test{background:#2f6bd6;} .p-pending{background:#8a7a68;}
+  .p-pending{background:var(--gray);}
   .bps{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 6px;}
   .bp{font-size:12px;border-radius:999px;padding:2px 10px;font-weight:600;}
   .b-p{background:#f6efe8;color:#7a5a3a;}
-  .b-b{background:#e8f0fe;color:#1f4a8a;}
-  .rowline{font-size:13px;color:#4a453f;margin:6px 0;line-height:1.6;}
-  .rowline b{color:#3d332b;}
-  .rowline .lb{display:inline-block;min-width:4.2em;color:#8a8178;font-weight:700;font-size:12.5px;}
-  .shoot{font-size:12.5px;background:#f7f3ec;border-radius:8px;padding:8px 12px;color:#5a5148;line-height:1.6;margin:6px 0;}
-  .shoot b{color:#3d332b;}
-  .shoot .hk{color:#c25e3c;font-weight:700;}
-  .verified{font-size:12px;color:#8a8178;background:#f4f7fb;border-radius:6px;padding:4px 10px;display:inline-block;}
-  .verified b{color:#1f7a4d;}
-  .next{margin-top:14px;background:#f4f0ea;border-radius:10px;padding:12px 16px;font-size:13px;color:#5a5148;}
-  .next b{color:#3d332b;}
-  .foot{font-size:11.5px;color:#a29a90;margin-top:22px;padding-top:12px;border-top:1px solid #e5dfd6;}
+  .b-b{background:var(--blue-soft);color:var(--blue-ink);}
+  .next{margin-top:14px;background:var(--info);border-radius:12px;padding:12px 16px;font-size:13px;color:#5a5148;}
+  .next b{color:var(--brown);}
+  .warn{margin-top:12px;background:#fdf2f2;border:1px solid #eab7b7;border-radius:10px;padding:9px 13px;font-size:12.5px;color:#a33;line-height:1.6;}
+  .warn b{color:#8a1f1f;}
+  .foot{font-size:12px;color:#a29a90;margin-top:30px;padding-top:14px;border-top:1px solid var(--line2);}
 </style>
 </head>
 <body>

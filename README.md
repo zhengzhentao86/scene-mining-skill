@@ -88,6 +88,11 @@ A：推荐先跑（卖点转买点 → 挖掘人群 → 挖掘场景），结果
 
 ---
 
+## 报告模板（跨平台统一版式）
+
+- 所有 HTML 报告都由 `scene-mining/assets/report-template.html` 固定生成：**只填数据，不改样式**（配色、字体、圆角、间距、class 全部锁定），不引用任何外部资源，断网即可打开。
+- 无论使用豆包、Codex、Claude 还是 WorkBuddy，同一份 Skill 产出的报告版式完全一致；填充规则与交付自检见 `scene-mining/references/report-style-guide.md`。
+
 ## 开源说明与咨询
 
 由抖音电商认证讲师郑镇涛免费开源-联系小助理7838053（微信）学习 AI 电商

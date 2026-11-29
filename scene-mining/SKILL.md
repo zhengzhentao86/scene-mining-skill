@@ -52,7 +52,13 @@ S1 买点库 + S2 人群匹配表（HTML 报告路径或链接，也可直接粘
 
 ## 输出与交付
 
-生成场景需求卡 HTML，结构与样式参照 [assets/report-template.html](assets/report-template.html)（骨架）和 [assets/example/](assets/example/)（七个跨品类真实样例）：
+### 报告版式硬约束（跨平台强制，Codex / Claude / WorkBuddy 等任何执行环境产出必须一致）
+
+- 必须以 [assets/report-template.html](assets/report-template.html) 为**唯一样式来源**：复制后只替换占位内容、按 HTML 注释整体复制同类场景卡；禁止修改 `<style>`、配色、字体、圆角、间距与 class 名，禁止自造组件或写内联样式，禁止引用任何外部 CSS/JS/字体/CDN，报告必须断网可打开。
+- 填充规则、设计 token、组件清单与交付前自检，统一遵照 [references/report-style-guide.md](references/report-style-guide.md)，交付前逐条过自检清单。
+- 数据缺失时保留区块写"待补充"，不得留 `{占位}` 残留、不得留白或删样式。
+
+报告内容结构（真实填充样例见 [assets/example/](assets/example/)，七个跨品类真实样例）：
 
 - `camel-scene.html` — 服饰鞋包（骆驼女鞋）：变装/同学种草模板
 - `kipling-scene.html` — 箱包（双肩包）：通勤/开学选包
