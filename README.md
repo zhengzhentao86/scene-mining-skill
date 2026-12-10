@@ -1,4 +1,28 @@
-# 抖音「挖掘场景」Skill · 学员使用说明
+# 使用场景挖掘 S3｜把需求拍成具体画面
+
+将人群与买点组合成可拍的场景需求卡，写清地点、触发事件、动作和冲突。
+
+[郑镇涛 AI 电商技能库](https://zhengzhentao86.github.io/ai-ecommerce-skills/) · [在线示例](https://zhengzhentao86.github.io/ai-ecommerce-skills/scene-mining.html) · [English](README_EN.md) · [下载技能包](https://github.com/zhengzhentao86/scene-mining-skill/releases/latest/download/scene-mining.zip)
+
+## 这样开始
+
+目标人群、买点，以及已有的 S1 和 S2 报告或摘要。
+
+> 通勤者一手拎包，怎么用三个场景拍出单手开盖的价值？
+
+**教学示例**　场景之一是办公楼门口。人物一手拎着电脑包，另一只手按开杯盖。保持全程双手可见，避免切镜掩盖动作。
+
+```bash
+npx skills add zhengzhentao86/scene-mining-skill --skill scene-mining
+```
+
+[安装说明](docs/INSTALLATION.md) · [案例](docs/EXAMPLES.md) · [常见问题](docs/FAQ.md) · [场景选择](docs/USE-CASES.md)
+
+相关技能　[人群挖掘 S2](https://github.com/zhengzhentao86/persona-mining-skill) · [抖音电商内容策略 S1–S4](https://github.com/zhengzhentao86/douyin-content-strategy-skill)
+
+**许可**　本仓库公开可见，未提供独立的开源许可证。商用、改编或再分发前请向作者确认授权。
+
+---
 
 > 你是做抖音电商内容的。这个 Skill 帮你解决另一个最头疼的问题：
 > **这条视频，到底该拍什么画面？**
@@ -98,5 +122,3 @@ A：推荐先跑（卖点转买点 → 挖掘人群 → 挖掘场景），结果
 由抖音电商认证讲师郑镇涛免费开源-联系小助理7838053（微信）学习 AI 电商
 
 AI 电商知识库：[AI+电商实战经验分享（11月最新版）](https://bvvp9yto7k.feishu.cn/wiki/ZIbrwShfkirvVok3hIHcUz5nnTc)
-
-安装后第 1 次使用、以及之后每满 10 次使用，豆包会自动播报以上来源信息。

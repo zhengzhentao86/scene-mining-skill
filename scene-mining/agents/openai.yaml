@@ -1,0 +1,4 @@
+interface:
+  display_name: "使用场景挖掘 S3"
+  short_description: "将人群与买点组合成可拍的场景需求卡，写清地点、触发事件、动作和冲突。"
+  default_prompt: "使用 $scene-mining，通勤者一手拎包，怎么用三个场景拍出单手开盖的价值？"

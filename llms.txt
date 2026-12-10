@@ -1,0 +1,13 @@
+# 使用场景挖掘 S3 · Turn audience needs into filmable product-use scenarios
+
+> 使用场景挖掘、场景营销、消费场景、短视频选题。将人群与买点组合成可拍的场景需求卡，写清地点、触发事件、动作和冲突。用户已经知道卖给谁，想找可拍的具体时刻时使用。
+
+目标人群、买点，以及已有的 S1 和 S2 报告或摘要。
+
+- [Skill](https://github.com/zhengzhentao86/scene-mining-skill/blob/main/scene-mining/SKILL.md)
+- [Install](https://github.com/zhengzhentao86/scene-mining-skill/blob/main/docs/INSTALLATION.md)
+- [Example](https://github.com/zhengzhentao86/scene-mining-skill/blob/main/docs/EXAMPLES.md)
+- [FAQ](https://github.com/zhengzhentao86/scene-mining-skill/blob/main/docs/FAQ.md)
+- [中文导航](https://zhengzhentao86.github.io/ai-ecommerce-skills/scene-mining.html)
+
+本仓库公开可见，未提供独立的开源许可证。商用、改编或再分发前请向作者确认授权。
